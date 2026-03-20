@@ -48,10 +48,10 @@ Code contributions are greatly appreciated: feel free to work on any reviewed fe
 Our contribution guidelines can be found [in this file](../CONTRIBUTING.md).
 
 7. **Merge**
-Once a feature is complete and tested according to the [contribution guidelines](../CONTRIBUTING.md) you can send us a PR to merge it to main.  
+Once a feature is complete and tested according to the [contribution guidelines](../CONTRIBUTING.md) you can send us a PR to merge it to main.
 
 8. **Documentation and sample updates**
-We will update the [documentation on learn.microsoft.com](https://learn.microsoft.com/windows/uwp) and if applicable add a sample to the [XAML Controls Gallery](https://github.com/Microsoft/Xaml-Controls-Gallery) app.  
+We will update the [documentation on learn.microsoft.com](https://learn.microsoft.com/windows/uwp) and if applicable add a sample to the [XAML Controls Gallery](https://github.com/Microsoft/Xaml-Controls-Gallery) app.
 Feel free to also contribute to docs and samples!  
 Once the docs and samples are updated we'll close the issue.
 
